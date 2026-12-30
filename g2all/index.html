@@ -2,45 +2,170 @@
 <html>
 <head>
     <title>k4niissg - GoldHEN Exploit</title>
+
     <style>
         @font-face {
             font-family: 'Times by Funtype Co.';
-            src: url('../fonts/TimesRegular-nvRpg.ttf') format('woff');
+            src: url('../fonts/TimesRegular-nvRpg.ttf') format('truetype');
             font-weight: normal;
             font-style: normal;
         }
 
+        :root {
+            --doom-green: #08BF7C;
+            --doom-dark: #00643D;
+            --doom-gold: #C5A34A;
+            --doom-silver: #9FA9B2;
+            --doom-black: #070508;
+        }
+
         body {
-            margin: 0; padding: 0; height: 100vh; background-color: #070508;
-            /* Image is located in the root folder, so we use ../img.jpg */
-            background-image: url('../img.jpg'); 
-            background-size: cover; background-position: center; background-repeat: no-repeat;
-            overflow: hidden; display: flex; justify-content: center; align-items: center;
+            margin: 0;
+            padding: 0;
+            height: 100vh;
+            background-color: var(--doom-black);
+            background-image: url('../img.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
             font-family: 'Times by Funtype Co.', Times, serif;
         }
 
+        /* Doctor Doom Top Bar */
+        #top-bar {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            min-height: 65px;
+            box-sizing: border-box;
+            padding: 12px 35px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: rgba(7, 5, 8, 0.94);
+            border-bottom: 2px solid var(--doom-green);
+            z-index: 200;
+        }
+
+        .brand {
+            color: var(--doom-gold);
+            font-size: 25px;
+            font-weight: bold;
+            letter-spacing: 2px;
+            text-shadow: none;
+        }
+
+        .contact-info {
+            display: flex;
+            align-items: center;
+            gap: 28px;
+        }
+
+        .contact-info a {
+            color: var(--doom-silver);
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: bold;
+            transition: color 0.2s ease;
+        }
+
+        .contact-info a:hover {
+            color: var(--doom-green);
+        }
+
+        .contact-label {
+            color: var(--doom-green);
+            margin-right: 5px;
+        }
+
         /* Hide old GamerHack text */
-        h1, hr, br, #msgs { display: none !important; }
+        h1, hr, br, #msgs {
+            display: none !important;
+        }
 
         #custom-msg {
-            display: none; position: absolute; top: 50%; left: 50%;
-            transform: translate(-50%, -50%); background: rgba(7, 5, 8, 0.95);
-            color: #9FA9B2; padding: 20px 30px; border-radius: 12px;
-            border: 2px solid #08BF7C; box-shadow: none;
-            text-align: center; z-index: 100; font-size: 20px; font-weight: bold;
-            direction: rtl; line-height: 1.6;
+            display: none;
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            background: rgba(7, 5, 8, 0.95);
+            color: var(--doom-silver);
+            padding: 20px 30px;
+            border-radius: 12px;
+            border: 2px solid var(--doom-green);
+            box-shadow: none;
+            text-align: center;
+            z-index: 100;
+            font-size: 20px;
+            font-weight: bold;
+            direction: rtl;
+            line-height: 1.6;
         }
 
         #loading-spinner {
-            display: none; position: absolute; bottom: 30px;
-            color: #000000; font-weight: bold; font-size: 22px;
+            display: none;
+            position: absolute;
+            bottom: 30px;
+            color: #000000;
+            font-weight: bold;
+            font-size: 22px;
             text-shadow: none;
+        }
+
+        @media screen and (max-width: 600px) {
+            #top-bar {
+                padding: 10px 15px;
+                flex-direction: column;
+                gap: 10px;
+            }
+
+            .brand {
+                font-size: 21px;
+            }
+
+            .contact-info {
+                gap: 15px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .contact-info a {
+                font-size: 14px;
+            }
         }
     </style>
 </head>
+
 <body>
+
+    <!-- Doctor Doom Header -->
+    <header id="top-bar">
+        <div class="brand">K4NIISSG</div>
+
+        <div class="contact-info">
+            <a href="tel:0780257213">
+                <span class="contact-label">PHONE</span>
+                0780257213
+            </a>
+
+            <a href="https://www.instagram.com/k4niissg/" target="_blank">
+                <span class="contact-label">INSTAGRAM</span>
+                k4niissg
+            </a>
+        </div>
+    </header>
+
     <div id="custom-msg"></div>
-    <div id="loading-spinner">Activating Exploit... Please Wait</div>
+
+    <div id="loading-spinner">
+        Activating Exploit... Please Wait
+    </div>
 
     <script>
         var uaFull = navigator.userAgent;
@@ -63,7 +188,6 @@
         }
 
         if (!isPS4) {
-            // Message displayed on PC
             document.addEventListener("DOMContentLoaded", () => {
                 showError("You are browsing from a PC<br>Please open this page using the PS4 browser");
             });
@@ -72,9 +196,6 @@
                 document.getElementById('loading-spinner').style.display = 'block';
             });
 
-            // ==========================================
-            // Cache System - First activation requires internet
-            // ==========================================
             if (window.applicationCache.status == '0') {
                 if (fwNum == 5.05 || fwNum == 5.07) {
                     window.location.replace("cache505.html");
@@ -90,9 +211,6 @@
                     showError('Unsupported Firmware: <span style="color: #08BF7C;">' + fwVersion + '</span>');
                 }
             } else {
-                // ==========================================
-                // If cache is loaded (Offline), run the exploit
-                // ==========================================
                 if (fwNum == 5.05 || fwNum == 5.07) {
                     var script = document.createElement('script');
                     script.src = "505/exploit.js";
@@ -117,7 +235,11 @@
                     var script = document.createElement('script');
                     script.src = "css/main.js";
                     script.onerror = onScriptError;
-                    script.onload = function () { setTimeout(function () { doJb(); }, 500); };
+                    script.onload = function () {
+                        setTimeout(function () {
+                            doJb();
+                        }, 500);
+                    };
                     document.head.appendChild(script);
                 }
                 else if (fwNum == 11.50 || fwNum == 11.52) {
@@ -142,5 +264,6 @@
     </script>
 
     <h1 id="msgs"></h1>
+
 </body>
 </html>
