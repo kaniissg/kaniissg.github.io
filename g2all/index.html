@@ -12,11 +12,11 @@
         }
 
         :root {
-            --doom-green: #08BF7C;
-            --doom-dark: #00643D;
-            --doom-gold: #C5A34A;
-            --doom-silver: #9FA9B2;
-            --doom-black: #070508;
+            --doom-green: #78836B;
+            --doom-dark: #343A3D;
+            --doom-gold: #D8D9CE;
+            --doom-silver: #B8BEC0;
+            --doom-black: #17191D;
         }
 
         body {
@@ -47,7 +47,7 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            background: rgba(7, 5, 8, 0.94);
+            background: rgba(23, 25, 29, 0.96);
             border-bottom: 2px solid var(--doom-green);
             z-index: 200;
         }
@@ -75,7 +75,7 @@
         }
 
         .contact-info a:hover {
-            color: var(--doom-green);
+            color: var(--doom-gold);
         }
 
         .contact-label {
@@ -94,8 +94,8 @@
             top: 50%;
             left: 50%;
             transform: translate(-50%, -50%);
-            background: rgba(7, 5, 8, 0.95);
-            color: var(--doom-silver);
+            background: rgba(23, 25, 29, 0.97);
+            color: var(--doom-gold);
             padding: 20px 30px;
             border-radius: 12px;
             border: 2px solid var(--doom-green);
@@ -112,7 +112,7 @@
             display: none;
             position: absolute;
             bottom: 30px;
-            color: #000000;
+            color: var(--doom-gold);
             font-weight: bold;
             font-size: 22px;
             text-shadow: none;
@@ -208,7 +208,7 @@
                 } else if (fwNum >= 11.50 && fwNum <= 14.02) {
                     window.location.replace("cacheslopkit.html");
                 } else {
-                    showError('Unsupported Firmware: <span style="color: #08BF7C;">' + fwVersion + '</span>');
+                    showError('Unsupported Firmware: <span style="color: #78836B;">' + fwVersion + '</span>');
                 }
             } else {
                 if (fwNum == 5.05 || fwNum == 5.07) {
@@ -257,7 +257,7 @@
                     document.head.appendChild(script);
                 }
                 else {
-                    showError('Unsupported Firmware: <span style="color: #08BF7C;">' + fwVersion + '</span>');
+                    showError('Unsupported Firmware: <span style="color: #78836B;">' + fwVersion + '</span>');
                 }
             }
         }
