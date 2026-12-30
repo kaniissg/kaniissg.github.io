@@ -5,15 +5,15 @@
     <style>
         body {
             margin: 0; padding: 0; height: 100vh; background-color: #070508;
-            /* الصورة موجودة في المجلد الرئيسي، لذلك نستخدم ../img.jpg */
+            /* Image is located in the root folder, so we use ../img.jpg */
             background-image: url('../img.jpg'); 
             background-size: cover; background-position: center; background-repeat: no-repeat;
             overflow: hidden; display: flex; justify-content: center; align-items: center;
             font-family: 'Cairo', sans-serif;
         }
-        /* إخفاء نصوص GamerHack القديمة */
+        /* Hide old GamerHack text */
         h1, hr, br, #msgs { display: none !important; }
-        
+
         #custom-msg {
             display: none; position: absolute; top: 50%; left: 50%;
             transform: translate(-50%, -50%); background: rgba(7, 5, 8, 0.95);
@@ -31,13 +31,13 @@
 </head>
 <body>
     <div id="custom-msg"></div>
-    <div id="loading-spinner">جاري تفعيل التهكير... يرجى الانتظار</div>
+    <div id="loading-spinner">Activating Exploit... Please Wait</div>
 
     <script>
         var uaFull = navigator.userAgent;
         var isPS4 = uaFull.indexOf('PlayStation') !== -1 || uaFull.indexOf('PS4') !== -1;
-        
-        // استخراج الإصدار
+
+        // Extract firmware version
         var match = uaFull.match(/PlayStation\s*[45][\/\s]*([\d\.]+)/i);
         var fwVersion = (match && match[1]) ? match[1] : "Unknown";
         var fwNum = parseFloat(fwVersion);
@@ -50,13 +50,13 @@
         }
 
         function onScriptError() {
-            showError("خطأ في تحميل ملفات التهكير!<br>تأكد من الاتصال بالإنترنت أو أعد المحاولة.");
+            showError("Error loading exploit files!<br>Check your internet connection or try again.");
         }
 
         if (!isPS4) {
-            // رسالة تظهر على الكمبيوتر
+            // Message displayed on PC
             document.addEventListener("DOMContentLoaded", () => {
-                showError("أنت تستعرض من الكمبيوتر<br>يرجى الفتح من متصفح PS4");
+                showError("You are browsing from a PC<br>Please open this page using the PS4 browser");
             });
         } else {
             document.addEventListener("DOMContentLoaded", () => {
@@ -64,7 +64,7 @@
             });
 
             // ==========================================
-            // نظام الكاش (Cache) - التفعيل الأول عبر الإنترنت
+            // Cache System - First activation requires internet
             // ==========================================
             if (window.applicationCache.status == '0') {
                 if (fwNum == 5.05 || fwNum == 5.07) {
@@ -82,7 +82,7 @@
                 }
             } else {
                 // ==========================================
-                // إذا كان الكاش محملاً (أوفلاين)، قم بتشغيل التهكير
+                // If cache is loaded (Offline), run the exploit
                 // ==========================================
                 if (fwNum == 5.05 || fwNum == 5.07) {
                     var script = document.createElement('script');
@@ -126,7 +126,7 @@
                     document.head.appendChild(script);
                 }
                 else {
-                    showError('إصدار غير مدعوم: <span style="color: #08BF7C;">' + fwVersion + '</span>');
+                    showError('Unsupported Firmware: <span style="color: #08BF7C;">' + fwVersion + '</span>');
                 }
             }
         }
