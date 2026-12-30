@@ -3,6 +3,13 @@
 <head>
     <title>k4niissg - GoldHEN Exploit</title>
     <style>
+        @font-face {
+            font-family: 'Times by Funtype Co.';
+            src: url('../fonts/times.woff') format('woff');
+            font-weight: normal;
+            font-style: normal;
+        }
+
         body {
             margin: 0; padding: 0; height: 100vh; background-color: #070508;
             /* Image is located in the root folder, so we use ../img.jpg */
@@ -11,6 +18,7 @@
             overflow: hidden; display: flex; justify-content: center; align-items: center;
             font-family: 'Times by Funtype Co.', Times, serif;
         }
+
         /* Hide old GamerHack text */
         h1, hr, br, #msgs { display: none !important; }
 
@@ -18,13 +26,14 @@
             display: none; position: absolute; top: 50%; left: 50%;
             transform: translate(-50%, -50%); background: rgba(7, 5, 8, 0.95);
             color: #9FA9B2; padding: 20px 30px; border-radius: 12px;
-            border: 2px solid #08BF7C; box-shadow: 0 0 20px rgba(8, 191, 124, 0.6);
+            border: 2px solid #08BF7C; box-shadow: none;
             text-align: center; z-index: 100; font-size: 20px; font-weight: bold;
             direction: rtl; line-height: 1.6;
         }
+
         #loading-spinner {
             display: none; position: absolute; bottom: 30px;
-            color: #08BF7C; font-weight: bold; font-size: 22px;
+            color: #000000; font-weight: bold; font-size: 22px;
             text-shadow: none;
         }
     </style>
@@ -131,6 +140,7 @@
             }
         }
     </script>
+
     <h1 id="msgs"></h1>
 </body>
 </html>
