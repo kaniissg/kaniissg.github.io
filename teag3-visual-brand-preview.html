@@ -1,56 +1,62 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#060908">
-  <meta name="description" content="معاينة الهوية البصرية المستقلة لمنصة TEaG3.">
-  <title>TEaG3 | الهوية التقنية</title>
+  <meta name="theme-color" content="#070508">
+  <meta name="description" content="Independent visual identity preview for k4niissg.">
+  <title>k4niissg | Technical Identity</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
   <style>
     :root {
       color-scheme: dark;
-      --bg:#060908; --surface:#0b120f; --surface-2:#101a15;
-      --green:#76ff03; --gold:#f5b942; --text:#f4f7f5; --muted:#98a8a0;
-      --line:rgba(118,255,3,.25); --glow:rgba(118,255,3,.11);
+      --bg:#070508;
+      --surface:#00643D;
+      --surface-2:#00643D;
+      --green:#08BF7C;
+      --gold:#00643D;
+      --text:#9FA9B2;
+      --muted:#9FA9B2;
+      --line:rgba(8,191,124,.25);
+      --glow:rgba(8,191,124,.11);
     }
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
     body{margin:0;min-height:100svh;color:var(--text);font-family:'Cairo',sans-serif;
-      background:radial-gradient(ellipse at 50% -12%,rgba(118,255,3,.12),transparent 44%),
-      linear-gradient(145deg,#050706,#0a120e 55%,#070a09)}
+      background:radial-gradient(ellipse at 50% -12%,rgba(8,191,124,.12),transparent 44%),
+      linear-gradient(145deg,#070508,#00643D 55%,#070508)}
     .shell{width:min(100% - 36px,1040px);margin:auto}
-    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #ffffff12}
+    header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid #9FA9B220}
     .brand{font-size:25px;font-weight:900;letter-spacing:1px;direction:ltr}
     .brand b{color:var(--green)}
-    .tag{color:var(--muted);font-size:12px;border:1px solid #ffffff20;border-radius:99px;padding:7px 12px}
+    .tag{color:var(--muted);font-size:12px;border:1px solid #9FA9B220;border-radius:99px;padding:7px 12px}
     main{padding:clamp(54px,9vw,100px) 0 56px;text-align:center}
-    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--gold);font-size:13px;font-weight:800;letter-spacing:.4px}
-    .eyebrow:before{content:"";width:22px;height:1px;background:var(--gold)}
+    .eyebrow{display:inline-flex;align-items:center;gap:9px;color:var(--green);font-size:13px;font-weight:800;letter-spacing:.4px}
+    .eyebrow:before{content:"";width:22px;height:1px;background:var(--green)}
     h1{font-size:clamp(40px,8vw,82px);line-height:1.15;margin:18px 0 14px;font-weight:900;letter-spacing:-1.5px}
     h1 span{color:var(--green);text-shadow:0 0 28px var(--glow)}
     .lead{max-width:660px;margin:0 auto;color:var(--muted);font-size:clamp(15px,2.3vw,18px);line-height:2}
-    .showcase{margin:42px auto 0;padding:clamp(22px,5vw,42px);max-width:820px;text-align:right;
-      background:linear-gradient(145deg,rgba(14,23,18,.96),rgba(8,13,10,.96));
+    .showcase{margin:42px auto 0;padding:clamp(22px,5vw,42px);max-width:820px;text-align:left;
+      background:linear-gradient(145deg,rgba(0,100,61,.96),rgba(7,5,8,.96));
       border:1px solid var(--line);border-radius:26px;
       box-shadow:0 24px 70px #0008,inset 0 0 42px var(--glow)}
     .showcase-head{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
     .showcase-title{font-size:18px;font-weight:800}
-    .status{display:inline-flex;align-items:center;gap:8px;color:var(--gold);font-size:12px;font-weight:800;
-      background:#f5b94212;border:1px solid #f5b94240;border-radius:99px;padding:7px 12px}
-    .dot{width:7px;height:7px;border-radius:50%;background:var(--gold);box-shadow:0 0 10px var(--gold)}
+    .status{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-size:12px;font-weight:800;
+      background:#08BF7C12;border:1px solid #08BF7C40;border-radius:99px;padding:7px 12px}
+    .dot{width:7px;height:7px;border-radius:50%;background:var(--green);box-shadow:0 0 10px var(--green)}
     .grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:26px}
-    .item{min-height:126px;padding:19px 16px;border-radius:17px;background:var(--surface-2);border:1px solid #ffffff12}
+    .item{min-height:126px;padding:19px 16px;border-radius:17px;background:#070508;border:1px solid #9FA9B220}
     .item strong{display:block;font-size:16px;color:var(--green);margin-bottom:7px}
     .item p{margin:0;color:var(--muted);font-size:12px;line-height:1.9}
     .palette{display:flex;gap:10px;align-items:center;margin-top:26px;flex-wrap:wrap}
     .swatch{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:11px}
-    .swatch i{width:18px;height:18px;border-radius:6px;border:1px solid #ffffff30;background:var(--swatch)}
-    .notice{margin:20px 0 0;padding:12px 14px;border-radius:12px;background:#ffffff08;
-      border:1px solid #ffffff15;color:#c3cec8;font-size:12px;line-height:1.9}
-    footer{padding:20px 0 28px;border-top:1px solid #ffffff12;color:var(--muted);font-size:11px;
+    .swatch i{width:18px;height:18px;border-radius:6px;border:1px solid #9FA9B230;background:var(--swatch)}
+    .notice{margin:20px 0 0;padding:12px 14px;border-radius:12px;background:#070508;
+      border:1px solid #9FA9B220;color:#9FA9B2;font-size:12px;line-height:1.9}
+    footer{padding:20px 0 28px;border-top:1px solid #9FA9B220;color:var(--muted);font-size:11px;
       display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
     @media(max-width:640px){.grid{grid-template-columns:1fr}.item{min-height:auto}.showcase{border-radius:20px}.tag{font-size:10px}}
     @media(prefers-reduced-motion:no-preference){.showcase{animation:rise .7s ease-out both}@keyframes rise{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}}
@@ -59,32 +65,36 @@
 <body>
   <div class="shell">
     <header>
-      <div class="brand" aria-label="TEaG3">TEa<b>G3</b></div>
-      <span class="tag">الهوية البصرية الرسمية</span>
+      <div class="brand" aria-label="k4niissg">k4niissg</div>
+      <span class="tag">Official Visual Identity</span>
     </header>
     <main>
-      <div class="eyebrow">تصميم موحّد · تجربة عربية</div>
-      <h1>تقنية أوضح.<br><span>هوية TEaG3.</span></h1>
-      <p class="lead">واجهة تعريفية مستقلة تجمع الطابع التقني الداكن مع الأخضر الحيوي والذهبي، وتضع المحتوى العربي في مقدمة التجربة على مختلف أحجام الشاشات.</p>
-      <section class="showcase" aria-label="مواصفات الهوية">
+      <div class="eyebrow">Unified Design · English Experience</div>
+      <h1>Clearer Technology.<br><span>k4niissg Identity.</span></h1>
+      <p class="lead">An independent landing page combining a dark technical aesthetic with vibrant green accents, delivering a clear and consistent experience across all screen sizes.</p>
+      <section class="showcase" aria-label="Identity Specifications">
         <div class="showcase-head">
-          <div class="showcase-title">ملامح النظام البصري</div>
-          <span class="status"><i class="dot" aria-hidden="true"></i> معاينة تصميمية</span>
+          <div class="showcase-title">Visual System Highlights</div>
+          <span class="status"><i class="dot" aria-hidden="true"></i> Design Preview</span>
         </div>
         <div class="grid">
-          <article class="item"><strong>واجهة عربية أولاً</strong><p>اتجاه RTL وتدرّج واضح للعناوين والنصوص.</p></article>
-          <article class="item"><strong>هوية تقنية</strong><p>تباين محسوب ومساحات داكنة ولمسات مضيئة.</p></article>
-          <article class="item"><strong>تصميم متجاوب</strong><p>تخطيط مرن للهواتف والأجهزة اللوحية والحواسيب.</p></article>
+          <article class="item"><strong>English First Interface</strong><p>Clear layout with structured headings and typography.</p></article>
+          <article class="item"><strong>Technical Identity</strong><p>Balanced contrast, dark surfaces and glowing accents.</p></article>
+          <article class="item"><strong>Responsive Design</strong><p>Flexible layouts for phones, tablets and desktops.</p></article>
         </div>
-        <div class="palette" aria-label="لوحة الألوان">
-          <span class="swatch"><i style="--swatch:#76ff03"></i> الأخضر · #76FF03</span>
-          <span class="swatch"><i style="--swatch:#f5b942"></i> الذهبي · #F5B942</span>
-          <span class="swatch"><i style="--swatch:#060908"></i> الخلفية · #060908</span>
+        <div class="palette" aria-label="Color Palette">
+          <span class="swatch"><i style="--swatch:#08BF7C"></i> Green · #08BF7C</span>
+          <span class="swatch"><i style="--swatch:#00643D"></i> Dark Green · #00643D</span>
+          <span class="swatch"><i style="--swatch:#9FA9B2"></i> Gray · #9FA9B2</span>
+          <span class="swatch"><i style="--swatch:#070508"></i> Black · #070508</span>
         </div>
-        <p class="notice">هذه صفحة عرض بصري فقط؛ لا تتصل بالأجهزة، ولا تفحص إصدارات النظام، ولا تشغّل أو تحمّل ملفات تنفيذية.</p>
+        <p class="notice">This is a visual showcase page only; it does not connect to devices, check system versions, or execute or download executable files.</p>
       </section>
     </main>
-    <footer><span>TEaG3 · Visual identity</span><span>© 2026 TEaG3</span></footer>
+    <footer>
+      <span>k4niissg · Visual Identity</span>
+      <span>Designed by k4niissg · © 2026 k4niissg</span>
+    </footer>
   </div>
 </body>
 </html>
