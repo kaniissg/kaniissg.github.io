@@ -4,7 +4,7 @@
     <title>k4niissg - GoldHEN Exploit</title>
     <style>
         body {
-            margin: 0; padding: 0; height: 100vh; background-color: #000;
+            margin: 0; padding: 0; height: 100vh; background-color: #070508;
             /* الصورة موجودة في المجلد الرئيسي، لذلك نستخدم ../img.jpg */
             background-image: url('../img.jpg'); 
             background-size: cover; background-position: center; background-repeat: no-repeat;
@@ -16,16 +16,16 @@
         
         #custom-msg {
             display: none; position: absolute; top: 50%; left: 50%;
-            transform: translate(-50%, -50%); background: rgba(10, 10, 15, 0.95);
-            color: #fff; padding: 20px 30px; border-radius: 12px;
-            border: 2px solid #ff0055; box-shadow: 0 0 20px rgba(255, 0, 85, 0.6);
+            transform: translate(-50%, -50%); background: rgba(7, 5, 8, 0.95);
+            color: #9FA9B2; padding: 20px 30px; border-radius: 12px;
+            border: 2px solid #08BF7C; box-shadow: 0 0 20px rgba(8, 191, 124, 0.6);
             text-align: center; z-index: 100; font-size: 20px; font-weight: bold;
             direction: rtl; line-height: 1.6;
         }
         #loading-spinner {
             display: none; position: absolute; bottom: 30px;
-            color: #00e5ff; font-weight: bold; font-size: 22px;
-            text-shadow: 0 0 10px #00e5ff;
+            color: #08BF7C; font-weight: bold; font-size: 22px;
+            text-shadow: 0 0 10px #08BF7C;
         }
     </style>
 </head>
@@ -78,7 +78,7 @@
                 } else if (fwNum >= 11.50 && fwNum <= 14.02) {
                     window.location.replace("cacheslopkit.html");
                 } else {
-                    showError('Unsupported Firmware: <span style="color: red;">' + fwVersion + '</span>');
+                    showError('Unsupported Firmware: <span style="color: #08BF7C;">' + fwVersion + '</span>');
                 }
             } else {
                 // ==========================================
@@ -126,7 +126,7 @@
                     document.head.appendChild(script);
                 }
                 else {
-                    showError('إصدار غير مدعوم: <span style="color: red;">' + fwVersion + '</span>');
+                    showError('إصدار غير مدعوم: <span style="color: #08BF7C;">' + fwVersion + '</span>');
                 }
             }
         }
